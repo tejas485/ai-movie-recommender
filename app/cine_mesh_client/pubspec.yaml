@@ -1,0 +1,28 @@
+name: cine_mesh_client
+description: "A decentralized, AI-driven movie recommendation application."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # External Feature Assets
+  walletconnect_flutter_v2: ^2.4.1
+  web3dart: ^2.7.3
+  http: ^1.2.2
+
+  shared_preferences: ^2.2.0
+  url_launcher: ^6.3.0
+  cached_network_image: ^3.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true

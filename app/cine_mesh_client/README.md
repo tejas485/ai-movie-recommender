@@ -89,7 +89,8 @@ Screenshots below document the prototype's UI, API communication, and developmen
 
 <!-- Add screenshot: docs/screenshots/landing-screen.png -->
 
-![Cinema AI Mesh Landing Screen](docs/screenshots/landing-screen.png)
+<img width="1920" height="1080" alt="Screenshot 2026-12-12 211040" src="https://github.com/user-attachments/assets/5735b791-1def-45f6-b73f-e7769901f6b9" />
+
 
 *Initial application screen with the Cinema AI Mesh branding and session entry interface.*
 

@@ -98,7 +98,8 @@ Screenshots below document the prototype's UI, API communication, and developmen
 
 <!-- Add screenshot: docs/screenshots/chat-interface.png -->
 
-![Cinema AI Mesh Chat Interface](docs/screenshots/chat-interface.png)
+<img width="1920" height="1080" alt="Screenshot 2026-12-13 191803" src="https://github.com/user-attachments/assets/f90ed722-1206-4a20-bb74-db1aeaa0f8c0" />
+
 
 *Chat-oriented interface for entering movie discovery requests.*
 
@@ -114,13 +115,16 @@ Screenshots below document the prototype's UI, API communication, and developmen
 
 <!-- Add screenshot: docs/screenshots/recommendation-results.png -->
 
-![Movie Recommendation Results](docs/screenshots/recommendation-results.png)
+<img width="1882" height="441" alt="Screenshot 2026-12-12 225640" src="https://github.com/user-attachments/assets/e144126f-3e2e-4587-a03e-016efb8aa89d" /><img width="891" height="255" alt="Screenshot 2026-12-12 153127" src="https://github.com/user-attachments/assets/7738eebd-a3bf-49a0-9111-dc4a4e8692fc" />
+
+
 
 *Example movie recommendations returned by the backend.*
 
 ### 5. Backend API Testing
 
 <!-- Add screenshot: docs/screenshots/api-testing.png -->
+![Uploading Screenshot 2026-12-12 153127.png…]()
 
 ![FastAPI API Testing](docs/screenshots/api-testing.png)
 
